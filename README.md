@@ -1,124 +1,100 @@
 <div align="center">
 
-# 🌸 Hi, I'm Reem
+# Hi, I'm Reem 👋
 
-### 💻 Software Developer | Web Design & Development
+### Aspiring Software Developer | IT Student 💻
 
-**Turning Ideas Into Digital Experiences**
+**Web Development • Mobile Applications • Programming**
 
-Passionate about programming, technology, and building creative digital solutions.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,100:171717&height=150&section=header&text=Welcome%20To%20My%20Profile&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%" />
+I am passionate about technology, programming, and building useful digital experiences.  
+I enjoy learning new technologies and developing my skills step by step.
 
 </div>
 
 ---
 
-## 👩‍💻 About Me | نبذة عني
+## 🌸 About Me
 
-Hello! I'm **Reem**, a software developer passionate about exploring the world of programming and technology.
+- 🎓 IT Student
+- 💻 Interested in Software Development
+- 🌐 Focused on Web Design & Development
+- 📱 Interested in Mobile Application Development
+- 🚀 Always learning and building new projects
 
-- 💻 Interested in different programming languages.
-- 🌐 Focused on Web Design & Development.
-- 🎨 Love creating modern and user-friendly websites.
-- 📱 Interested in Mobile Application Development.
-- 🤖 Curious about Artificial Intelligence and new technologies.
-- 🚀 Always learning, creating, and improving.
+## 🎯 My Main Focus
 
----
-
-## 💗 My Specialization | تخصصي
-
-**Web Design & Development**
-
-- Front-End Development
+- Front-End Web Development
 - Back-End Development
 - Responsive Web Design
-- User Interface (UI) Design
-- User Experience (UX) Design
+- Mobile App Development
+- UI/UX Design
 
----
+## 💻 Programming Languages
 
-## 💻 Programming Languages | لغات البرمجة
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
+</p>
 
-- Python
-- Java
-- JavaScript
-- TypeScript
-- C
-- C++
-- C#
-- PHP
-- Dart
-- Kotlin
-- Swift
-- Go
-- Rust
-- SQL
+## 🌐 Web Development
 
----
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+</p>
 
-## 🛠️ Frameworks & Technologies | الأطر والتقنيات
+## 📱 Mobile App Development
 
-- Flutter | Mobile App Development
-- React | Front-End Development
-- Angular | Web Development
-- Vue.js | Front-End Development
-- Next.js | Web Development
-- Node.js | Back-End Development
-- Laravel | PHP Web Development
-- Django | Python Web Development
-- ASP.NET | Web Application Development
+<p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+</p>
 
----
+## 🗄️ Databases
 
-## 📱 Mobile App Development | تطوير تطبيقات الهواتف
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+</p>
 
-- Flutter
-- Dart
-- Android Development
-- iOS Development
+## 🛠️ Tools
 
----
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
 
-## 🗄️ Databases | قواعد البيانات
+## 📚 Currently Learning
 
-- MySQL
-- PostgreSQL
-- SQLite
-- MongoDB
-- Firebase
+- Software Engineering
+- Web Development
+- Flutter & Dart
+- Python Programming
+- Building Real-World Projects
 
----
+## 🌷 My Goal
 
-## 🎯 My Goals | أهدافي
-
-- Become a skilled software developer.
-- Explore different programming technologies.
-- Specialize in professional web development.
-- Build creative websites and mobile applications.
-- Keep learning and growing in the tech world.
-
----
-
-## 📊 GitHub Journey | رحلتي في جيت هب
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=rose_pine&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=rose_pine&hide_border=true" width="48%" />
-
-</div>
+To become a skilled software developer, create meaningful projects, and keep growing in the world of technology.
 
 ---
 
 <div align="center">
 
-### 🌷 Thanks for visiting my profile!
+### ✨ Learning • Building • Growing ✨
 
-**Learning • Coding • Creating • Growing**
-
-💗 Let's build something amazing together!
+**Thanks for visiting my profile! 💗**
 
 </div>
