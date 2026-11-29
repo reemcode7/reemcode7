@@ -39,7 +39,9 @@ Hello! I'm **Reem**, a software developer passionate about exploring the world o
 
 ---
 
-## 💻 Programming Languages | لغات البرمجة
+## 💻 My Skills & Technologies | مهاراتي وتقنياتي
+
+### Programming Languages | لغات البرمجة
 
 - Python
 - Java
@@ -56,38 +58,50 @@ Hello! I'm **Reem**, a software developer passionate about exploring the world o
 - Rust
 - SQL
 
----
+### Web Development | تطوير الويب
 
-## 🛠️ Frameworks & Technologies | الأطر والتقنيات
+- HTML
+- CSS
+- JavaScript
+- React
+- Angular
+- Vue.js
+- Next.js
+- Node.js
+- Laravel
+- Django
+- ASP.NET
 
-- Flutter | Mobile App Development
-- React | Front-End Development
-- Angular | Web Development
-- Vue.js | Front-End Development
-- Next.js | Web Development
-- Node.js | Back-End Development
-- Laravel | PHP Web Development
-- Django | Python Web Development
-- ASP.NET | Web Application Development
-
----
-
-## 📱 Mobile App Development | تطوير تطبيقات الهواتف
+### Mobile App Development | تطوير تطبيقات الهواتف
 
 - Flutter
 - Dart
 - Android Development
 - iOS Development
 
----
-
-## 🗄️ Databases | قواعد البيانات
+### Databases | قواعد البيانات
 
 - MySQL
 - PostgreSQL
 - SQLite
 - MongoDB
 - Firebase
+
+### Tools & Technologies | الأدوات والتقنيات
+
+- Git
+- GitHub
+- Visual Studio Code
+
+---
+
+## 🌸 Currently Learning | أتعلم حاليًا
+
+- Software Development
+- Web Development
+- Flutter & Dart
+- Python Programming
+- Mobile App Development
 
 ---
 
@@ -118,40 +132,6 @@ Hello! I'm **Reem**, a software developer passionate about exploring the world o
 ### 🌷 Thanks for visiting my profile!
 
 **Learning • Coding • Creating • Growing**
----
-
-## 💻 My Skills & Technologies
-
-### Programming Languages
-- Python
-- Java
-- JavaScript
-- TypeScript
-- C++
-- PHP
-- Dart
-
-### Web Development
-- HTML
-- CSS
-- React
-- Node.js
-
-### Mobile Development
-- Flutter
-- Dart
-
-### Databases
-- MySQL
-- SQLite
-- Firebase
-
----
-
-### 🌸 Currently Learning
-- Software Development
-- Web Development
-- Mobile App Development
 
 💗 Let's build something amazing together!
 
